@@ -1,0 +1,92 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+# 現行サイト（masumura.ues.tmu.ac.jp/dr_gis）のダウンロードページの記載をもとに作成。
+
+id: drgis-1923-great-kanto-eq-firespread
+title:
+  ja: 関東大震災延焼範囲（東京市・横浜市）
+  en: Areas burned in the 1923 Great Kanto Earthquake fires (Tokyo and Yokohama)
+description:
+  ja: |
+    関東大震災（1923年）の火災による焼失区域を、当時の被害図から作成したデータです。
+    東京市は『東京市火災動態地圖』をもとにした焼失区域、横浜市は『横浜復興誌』附図「震災被害図」をもとにした焼失区域・倒潰区域・崖崩れ等の範囲と、焼失・損壊した橋梁、被害を受けた堤防を収録しています。
+  en: |
+    Areas burned by the fires after the 1923 Great Kanto Earthquake, digitized from contemporary damage maps of Tokyo City and Yokohama City.
+    The Yokohama layers also include collapsed areas, landslides, damaged bridges and damaged levees shown on the same map.
+event: 1923-great-kanto-eq
+regions: [東京市, 横浜市]
+period: "1923"
+version: 1.0.0
+release_date: "2026-12-10"     # TODO: 実際の初回リリース日
+concept_doi: null
+
+creators:
+  - family_name: 益邑
+    given_name: 明伸
+    affiliation: 東京都立大学
+  - family_name: 石原
+    given_name: 滉士
+    affiliation: 東京都立大学
+  - family_name: 佐々木
+    given_name: 里菜
+    affiliation: 東京都立大学
+  - family_name: 市古
+    given_name: 太郎
+    affiliation: 東京都立大学
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興に関するGISデータアーカイブ」データ
+
+sources:
+  - text: 文部省震災豫防調査會 編『東京市火災動態地圖 大正十二年九月大震災』, 文部省震災豫防調査會, 川流堂小林又七（發賣）, 1924.9.（国立国会図書館デジタルコレクション）
+    url: https://dl.ndl.go.jp/pid/981890
+  - text: 横浜市『横浜復興誌』第二編「附図 震災被害図」（Wikimedia Commons）
+    url: https://commons.wikimedia.org/wiki/File:横浜復興誌_付図_震災被害図.jpg
+  - text: 市古太郎（2022）「東京市火災動態地図」のデジタイズ作業と考察, 日本建築学会防火部門研究協議会資料「関東大震災と火災延焼動態調査〜その現代的意義と活用方策〜」, pp.29-30
+method: |
+  東京市：市古太郎がジオリファレンスした『東京市火災動態地圖』のGeoTIFF（2021年12月作成）をもとに、益邑明伸・石原滉士が焼失区域をトレースした（2023年1月）。
+  横浜市：『横浜復興誌』附図「震災被害図」を佐々木里菜がジオリファレンスし、凡例ごとに範囲・橋梁・堤防をトレースした（2023年5月）。
+  2026年の移行時に座標系をJGD2011（EPSG:6668）にそろえ、GISソフトが付けた列（OBJECTID・Shape_Length・Shape_Area）を除き、自治体名（City）と凡例（category）の列に整理した。
+accuracy: |
+  原図のジオリファレンスとトレースによる位置誤差を含む。
+  東京市のデータは焼失区域の外形のみで、『東京市火災動態地圖』に描かれた時刻ごとの延焼の進み方は含まない。
+  原図の不正なジオメトリ（自己交差など）は移行時に修正した。
+crs: 6668                       # JGD2011（地理座標）
+
+files:
+  - id: tokyo
+    path: data/tokyo.geojson
+    title: 東京市 焼失区域
+    geometry_type: Polygon
+  - id: yokohama
+    path: data/yokohama.geojson
+    title: 横浜市 震災被害区域（焼失区域・倒潰区域・家屋現在区域・崖崩れ）
+    geometry_type: Polygon
+  - id: yokohama_bridges
+    path: data/yokohama_bridges.geojson
+    title: 横浜市 被害橋梁
+    geometry_type: Point
+  - id: yokohama_levees
+    path: data/yokohama_levees.geojson
+    title: 横浜市 被害堤防
+    geometry_type: LineString
+
+attributes:
+  - name: City
+    type: string
+    description: 自治体（"Tokyo" / "Yokohama"）
+  - name: category
+    type: string
+    description: 原図の凡例。横浜市の区域は「焼失区域」「倒潰区域」「家屋現在区域」「崖崩れ」、橋梁は「焼失・全壊」「一部焼失・半壊」。東京市はすべて「焼失区域」。堤防にはこの列はない
+
+extra_assets:                   # リリースに手動で添付する（リポジトリには入れない）
+  - name: drgis-1923-great-kanto-eq-firespread_tokyo_kasaidotaichizu.tif
+    description: 『東京市火災動態地圖』をジオリファレンスした画像（GeoTIFF、市古太郎作成、約96MB）
+  - name: drgis-1923-great-kanto-eq-firespread_yokohama_shinsaihigaizu.tif
+    description: 『横浜復興誌』附図「震災被害図」をジオリファレンスした画像（GeoTIFF、約271MB）
+
+related_maps:
+  - title: 地図と振り返る関東大震災100年
+    url: https://experience.arcgis.com/experience/b200443172c240b1b14bac79fb8e386b
+related_publications: []
+keywords: [関東大震災, 火災, 延焼範囲, 震災被害, 東京, 横浜, GIS]
