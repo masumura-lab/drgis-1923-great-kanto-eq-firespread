@@ -1,0 +1,46 @@
+{
+  "upload_type": "dataset",
+  "title": "関東大震災延焼範囲（東京市・横浜市） / Areas burned in the 1923 Great Kanto Earthquake fires (Tokyo and Yokohama)",
+  "description": "<p>関東大震災（1923年）の火災による焼失区域を、当時の被害図から作成したデータです。</p><p>東京市は『東京市火災動態地圖』をもとにした焼失区域、横浜市は『横浜復興誌』附図「震災被害図」をもとにした焼失区域・倒潰区域・崖崩れ等の範囲と、焼失・損壊した橋梁、被害を受けた堤防を収録しています。</p><p>Areas burned by the fires after the 1923 Great Kanto Earthquake, digitized from contemporary damage maps of Tokyo City and Yokohama City.</p><p>The Yokohama layers also include collapsed areas, landslides, damaged bridges and damaged levees shown on the same map.</p><h4>出典資料 / Sources</h4><ul><li>文部省震災豫防調査會 編『東京市火災動態地圖 大正十二年九月大震災』, 文部省震災豫防調査會, 川流堂小林又七（發賣）, 1924.9.（国立国会図書館デジタルコレクション）</li><li>横浜市『横浜復興誌』第二編「附図 震災被害図」（Wikimedia Commons）</li><li>市古太郎（2022）「東京市火災動態地図」のデジタイズ作業と考察, 日本建築学会防火部門研究協議会資料「関東大震災と火災延焼動態調査〜その現代的意義と活用方策〜」, pp.29-30</li></ul>",
+  "creators": [
+    {
+      "name": "益邑, 明伸",
+      "affiliation": "東京都立大学"
+    },
+    {
+      "name": "石原, 滉士",
+      "affiliation": "東京都立大学"
+    },
+    {
+      "name": "佐々木, 里菜",
+      "affiliation": "東京都立大学"
+    },
+    {
+      "name": "市古, 太郎",
+      "affiliation": "東京都立大学"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "関東大震災",
+    "火災",
+    "延焼範囲",
+    "震災被害",
+    "東京",
+    "横浜",
+    "GIS"
+  ],
+  "language": "jpn",
+  "communities": [
+    {
+      "identifier": "drgis-archive"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-1923-great-kanto-eq-firespread/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

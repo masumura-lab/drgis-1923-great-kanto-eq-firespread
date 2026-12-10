@@ -1,0 +1,34 @@
+# このファイルは metadata.yml から自動生成されます。直接編集しないでください。
+cff-version: 1.2.0
+message: このデータを利用する場合は、以下のとおり引用してください。
+type: dataset
+title: 関東大震災延焼範囲（東京市・横浜市）
+abstract: '関東大震災（1923年）の火災による焼失区域を、当時の被害図から作成したデータです。
+
+  東京市は『東京市火災動態地圖』をもとにした焼失区域、横浜市は『横浜復興誌』附図「震災被害図」をもとにした焼失区域・倒潰区域・崖崩れ等の範囲と、焼失・損壊した橋梁、被害を受けた堤防を収録しています。'
+authors:
+- family-names: 益邑
+  given-names: 明伸
+  affiliation: 東京都立大学
+- family-names: 石原
+  given-names: 滉士
+  affiliation: 東京都立大学
+- family-names: 佐々木
+  given-names: 里菜
+  affiliation: 東京都立大学
+- family-names: 市古
+  given-names: 太郎
+  affiliation: 東京都立大学
+version: 1.0.0
+date-released: '2026-12-10'
+license: CC-BY-4.0
+keywords:
+- 関東大震災
+- 火災
+- 延焼範囲
+- 震災被害
+- 東京
+- 横浜
+- GIS
+url: https://masumura-lab.jp/dr_gis/datasets/drgis-1923-great-kanto-eq-firespread/
+repository-code: https://github.com/masumura-lab/drgis-1923-great-kanto-eq-firespread
