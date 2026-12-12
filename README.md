@@ -35,6 +35,13 @@
 | `drgis-1923-great-kanto-eq-firespread.gpkg` のレイヤー `yokohama_bridges` / `drgis-1923-great-kanto-eq-firespread_yokohama_bridges.geojson` | 横浜市 被害橋梁 | Point |
 | `drgis-1923-great-kanto-eq-firespread.gpkg` のレイヤー `yokohama_levees` / `drgis-1923-great-kanto-eq-firespread_yokohama_levees.geojson` | 横浜市 被害堤防 | LineString |
 
+### 別に提供するファイル
+
+次のファイルはサイズや利用条件の理由でリリースや Zenodo には含めず、別に提供しています。利用条件はファイルごとに示します。
+
+- [1925TokyoShiKasaiDotaiChiZu1.tif](https://masumura-lab.jp/dr_gis/files/drgis-1923-great-kanto-eq-firespread/1925TokyoShiKasaiDotaiChiZu1.tif)（96 MB）：『東京市火災動態地圖』を市古太郎がジオリファレンスした画像（GeoTIFF、2021年12月作成）
+  - 利用条件：CC BY 4.0（作成：市古太郎）。原図は文部省震災豫防調査會 編『東京市火災動態地圖 大正十二年九月大震災』（1924年、国立国会図書館デジタルコレクション https://dl.ndl.go.jp/pid/981890 ）。
+
 ## 元のデータ（出典資料）
 
 - 文部省震災豫防調査會 編『東京市火災動態地圖 大正十二年九月大震災』, 文部省震災豫防調査會, 川流堂小林又七（發賣）, 1924.9.（国立国会図書館デジタルコレクション） https://dl.ndl.go.jp/pid/981890
