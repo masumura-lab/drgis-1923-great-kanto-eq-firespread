@@ -79,11 +79,7 @@ attributes:
     type: string
     description: 原図の凡例。横浜市の区域は「焼失区域」「倒潰区域」「家屋現在区域」「崖崩れ」、橋梁は「焼失・全壊」「一部焼失・半壊」。東京市はすべて「焼失区域」。堤防にはこの列はない
 
-extra_assets:                   # リリースに手動で添付する（リポジトリには入れない）
-  - name: drgis-1923-great-kanto-eq-firespread_tokyo_kasaidotaichizu.tif
-    description: 『東京市火災動態地圖』をジオリファレンスした画像（GeoTIFF、市古太郎作成、約96MB）
-  - name: drgis-1923-great-kanto-eq-firespread_yokohama_shinsaihigaizu.tif
-    description: 『横浜復興誌』附図「震災被害図」をジオリファレンスした画像（GeoTIFF、約271MB）
+extra_assets: []                # ジオリファレンスした原図の画像（GeoTIFF）は公開しない（2026-12-12 決定）
 
 related_maps:
   - title: 地図と振り返る関東大震災100年
