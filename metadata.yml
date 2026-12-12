@@ -17,7 +17,7 @@ regions: [東京市, 横浜市]
 period: "1923"
 version: 1.0.0
 release_date: "2026-12-13"
-concept_doi: null
+concept_doi: 10.5281/zenodo.25132377
 
 creators:
   - family_name: 益邑
