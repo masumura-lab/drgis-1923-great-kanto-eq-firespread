@@ -33,8 +33,6 @@
 | `drgis-1923-great-kanto-eq-firespread.gpkg` のレイヤー `yokohama` / `drgis-1923-great-kanto-eq-firespread_yokohama.geojson` | 横浜市 震災被害区域（焼失区域・倒潰区域・家屋現在区域・崖崩れ） | Polygon |
 | `drgis-1923-great-kanto-eq-firespread.gpkg` のレイヤー `yokohama_bridges` / `drgis-1923-great-kanto-eq-firespread_yokohama_bridges.geojson` | 横浜市 被害橋梁 | Point |
 | `drgis-1923-great-kanto-eq-firespread.gpkg` のレイヤー `yokohama_levees` / `drgis-1923-great-kanto-eq-firespread_yokohama_levees.geojson` | 横浜市 被害堤防 | LineString |
-| `drgis-1923-great-kanto-eq-firespread_tokyo_kasaidotaichizu.tif` | 『東京市火災動態地圖』をジオリファレンスした画像（GeoTIFF、市古太郎作成、約96MB） | ラスタ |
-| `drgis-1923-great-kanto-eq-firespread_yokohama_shinsaihigaizu.tif` | 『横浜復興誌』附図「震災被害図」をジオリファレンスした画像（GeoTIFF、約271MB） | ラスタ |
 
 ## 元のデータ（出典資料）
 
